@@ -6,7 +6,6 @@
 - 🎓 BS in Mathematics and Statistics at Sun Yat-sen University, MS in Statistics at University of Washington
 - 🔍 Passionate about writing elegant code and robust solutions
 - 📖 Learning more about AI Agent and Fullstack Development
-- 📫 Pursuing a career as a Software Development Engineer
 - 🌍 Fluent in English, Japanese, Cantonese, and Mandarin 
 
 ## 🛠️ Tech Stack
